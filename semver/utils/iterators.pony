@@ -9,7 +9,7 @@ class EmptyIterator[A] is Iterator[A]
   fun ref next(): A ? =>
     error
 
-class ZipIterator[A, B] is Iterator[(A, B)]
+class ZipIterator[A, B] is Iterator[(A!, B)]
   """
   Pairs elements from two iterators, stopping when either is exhausted.
   """
@@ -24,5 +24,5 @@ class ZipIterator[A, B] is Iterator[(A, B)]
   fun ref has_next(): Bool =>
     ia.has_next() and ib.has_next()
 
-  fun ref next(): (A, B) ? =>
+  fun ref next(): (A!, B) ? =>
     (ia.next()?, ib.next()?)

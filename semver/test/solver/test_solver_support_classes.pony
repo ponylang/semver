@@ -34,8 +34,8 @@ class \nodoc\ TestSolverSupportClasses is UnitTest
     let a4 = Artifact("bar", Version(3))
 
     h.assert_eq[String](
-      "foo @ 1.0.0 -> "
-        + "[bar [1.0.0 (incl) to 2.0.0 (incl)]]",
+      "foo @ 1.0.0 -> " +
+        "[bar [1.0.0 (incl) to 2.0.0 (incl)]]",
       a1.string())
     h.assert_eq[String](
       "foo @ 1.0.0 -> []", a2.string())

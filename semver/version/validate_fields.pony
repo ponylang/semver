@@ -46,8 +46,8 @@ primitive ValidateFields
       not Strings.contains_only(
         field, Consts.alphanums())
     then
-      field_id
-        + " contains non-alphanumeric characters"
+      field_id +
+        " contains non-alphanumeric characters"
     else
       ""
     end

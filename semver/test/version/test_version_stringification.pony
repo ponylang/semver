@@ -24,7 +24,9 @@ class \nodoc\ TestVersionStringification is UnitTest
     h.assert_eq[String]("", v3.build_string())
     h.assert_eq[String]("3.0.0-alpha.0.beta", v3.string())
 
-    let v4 = Version(where major' = 4, build_fields' = ["buildinfo"; "morebuildinfo"])
+    let v4 =
+      Version(
+        where major' = 4, build_fields' = ["buildinfo"; "morebuildinfo"])
     h.assert_eq[String]("4.0.0", v4.major_minor_patch_string())
     h.assert_eq[String]("", v4.pre_release_string())
     h.assert_eq[String]("buildinfo.morebuildinfo", v4.build_string())

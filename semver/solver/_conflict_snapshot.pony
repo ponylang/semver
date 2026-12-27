@@ -28,7 +28,7 @@ class _ConflictSnapshot is Stringable
     end
 
     result.append(
-      " conflicted with picked artifacts ["
-        + ",".join(activated.values()) + "]")
+      " conflicted with picked artifacts [" +
+        ",".join(activated.values()) + "]")
 
     result

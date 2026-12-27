@@ -47,8 +47,8 @@ class \nodoc\ TestRangeMatching is UnitTest
           e,
           vr.contains(v)
           where msg =
-            "from=" + vr.from.string()
-              + ", to=" + vr.to.string()
-              + ", v=" + v.string())
+            "from=" + vr.from.string() +
+              ", to=" + vr.to.string() +
+              ", v=" + v.string())
       end
     end
