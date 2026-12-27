@@ -33,6 +33,6 @@ class \nodoc\ TestRangeOverlapDetection is UnitTest
         expected,
         vr1.overlaps(vr2)
         where msg =
-          "vr1=[" + vr1.string() + "]"
-            + ", vr2=[" + vr2.string() + "]")
+          "vr1=[" + vr1.string() + "]" +
+            ", vr2=[" + vr2.string() + "]")
     end

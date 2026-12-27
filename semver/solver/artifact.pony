@@ -29,6 +29,6 @@ class Artifact is (ComparableMixin[Artifact] & Hashable & Stringable)
   fun string(): String =>
     (recover String() end)
       .> append(
-        name + " @ " + version.string()
-          + " -> ["
-          + ",".join(depends_on.values()) + "]")
+        name + " @ " + version.string() +
+          " -> [" +
+          ",".join(depends_on.values()) + "]")
